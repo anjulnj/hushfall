@@ -1,0 +1,22 @@
+HOW TO INSTALL HUSHFALL
+
+1. Drag Hushfall onto the Applications folder.
+2. Open Hushfall from Applications.
+
+THE FIRST TIME ONLY
+macOS will say it could not verify Hushfall. That is because this free app is not registered with Apple.
+If you trust it (the full source code is public):
+
+   a. Click "Done" on the message.
+   b. Open System Settings, then Privacy & Security, and scroll down.
+   c. Next to the line about Hushfall, click "Open Anyway", and confirm.
+
+After that it opens like any other app. It appears in the menu bar as "Hushfall".
+
+TO UPDATE
+Quit Hushfall, download the newest version, and drag it onto Applications again. Your settings stay.
+
+TO REMOVE
+Quit Hushfall and move it from Applications to the Trash.
+
+https://github.com/anjulnj/hushfall

@@ -10,5 +10,5 @@ new_lc="$(echo "$NEW" | tr '[:upper:]' '[:lower:]')"
 find . -type f \( -name '*.swift' -o -name '*.sh' -o -name '*.md' -o -name '*.command' \) -not -path './build/*' -print0 |
     xargs -0 sed -i '' -e "s/$OLD/$NEW/g" -e "s/$old_lc/$new_lc/g"
 printf '%s\n' "$NEW" > NAME
-rm -rf build
+rm -rf build dist
 echo "Renamed $OLD to $NEW. Now run: scripts/test.sh --quick"

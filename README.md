@@ -4,6 +4,12 @@
 
 [![Hushfall in motion](docs/images/preview.gif)](https://github.com/anjulnj/hushfall/releases/download/v1.0/Hushfall_launch.mp4)
 
+## [⬇ Download Hushfall for Mac](https://github.com/anjulnj/hushfall/releases/latest/download/Hushfall.dmg)
+
+macOS 14 or newer. Open the downloaded file, drag Hushfall to Applications, and see
+[the first launch](#install) below. [Zip instead](https://github.com/anjulnj/hushfall/releases/latest/download/Hushfall.zip) ·
+[All versions](https://github.com/anjulnj/hushfall/releases) · [What changed](CHANGELOG.md)
+
 **[▶ Download the 37-second film, with sound](https://github.com/anjulnj/hushfall/releases/download/v1.0/Hushfall_launch.mp4)**
 
 Hushfall is a small, free, open-source macOS app. Snow, leaves, petals or rain fall on your desktop,
@@ -34,15 +40,22 @@ They peek in from the side of the screen, watch your pointer, and react when you
 
 ## Install
 
-You need macOS 14 or newer and the Swift compiler (`xcode-select --install`).
+1. Download **[Hushfall.dmg](https://github.com/anjulnj/hushfall/releases/latest/download/Hushfall.dmg)** and open it.
+2. Drag Hushfall onto Applications, then open it.
+3. **First launch only:** macOS says it could not verify the app, because this free app is not registered with
+   Apple. Click *Done*, open **System Settings › Privacy & Security**, and click **Open Anyway** next to Hushfall.
+
+To update, use *Check for updates* in the menu bar, then drag the new version over the old one.
+
+### Or build it yourself
+
+With the Swift compiler installed (`xcode-select --install`), nothing needs approving:
 
 ```bash
 git clone https://github.com/anjulnj/hushfall.git
 cd hushfall
 bash scripts/install.sh
 ```
-
-This builds the app on your own Mac and copies it to `/Applications`.
 
 ## Use
 
@@ -73,8 +86,8 @@ On battery it draws half as many flakes at 30 pictures a second.
 
 ## Status
 
-Built and tested on macOS 27 with Apple silicon. Older macOS versions, Intel Macs and setups with several
-screens have not been tested yet. Reports and fixes are welcome.
+Built and tested on macOS 27 with Apple silicon. The download also contains an Intel version, which has not
+been tried on an Intel Mac. Older macOS versions and setups with several screens are also untested. Reports and fixes are welcome.
 
 ## Develop
 

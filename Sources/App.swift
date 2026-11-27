@@ -465,6 +465,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             crowd.setPace(Float(Motes.slow))
         })
         menu.addItem(.separator())
+        // the app itself never goes online: this opens the download page in your browser
+        let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "?"
+        menu.addItem(ActionItem("Check for updates…  (you have \(version))") {
+            if let page = URL(string: "https://github.com/anjulnj/hushfall/releases/latest") { NSWorkspace.shared.open(page) }
+        })
         menu.addItem(ActionItem("Quit Hushfall   ⌃⌥⌘Q") { NSApp.terminate(nil) })
     }
 
