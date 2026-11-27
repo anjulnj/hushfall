@@ -4,7 +4,7 @@
 
 [![Hushfall in motion](docs/images/preview.gif)](https://github.com/anjulnj/hushfall/releases/download/v1.0/Hushfall_launch.mp4)
 
-**[▶ Watch the 37-second film, with sound](https://github.com/anjulnj/hushfall/releases/download/v1.0/Hushfall_launch.mp4)**
+**[▶ Download the 37-second film, with sound](https://github.com/anjulnj/hushfall/releases/download/v1.0/Hushfall_launch.mp4)**
 
 Hushfall is a small, free, open-source macOS app. Snow, leaves, petals or rain fall on your desktop,
 pile up on the tops of your windows and react to your pointer. It stays behind the window you are working in.
